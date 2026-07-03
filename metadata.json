@@ -1,0 +1,6 @@
+{
+  "name": "Daily Activity Reminder",
+  "description": "An application to track and schedule daily activities, with voiced reminders, calendar syncing, and Google Gemini powered motivational daily summaries.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
